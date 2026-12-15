@@ -19,7 +19,7 @@ class bankAccount:
 
 
     def withdraw(self, amount):
-    # BUG: Does not check for negative amounts!
-    if amount > self.__balance:
-        raise ValueError("Insufficient funds!")
-    self.__balance -= amount
+        # BUG: Does not check for negative amounts!
+        if amount > self.__balance:
+            raise ValueError("Insufficient funds!")
+        self.__balance -= amount
