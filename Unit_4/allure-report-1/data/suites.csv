@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Verify that the password policy is enforced correctly","13241","test_check_password_policy_compliance","tests","2026-12-16","failed","2026-12-16","TestCardOneCredentials","test_card_one_credentials","",""
+"Verify that the session timer displays the correct initial value","3564","test_check_timer_initial_value","tests","2026-12-16","failed","2026-12-16","TestSessionTimer","test_session_timer","",""
+"Verify that the email domain extensions are acceptable","8065","test_check_email_domain_extensions","tests","2026-12-16","passed","2026-12-16","TestCardOneCredentials","test_card_one_credentials","",""
+"Verify that the cookies banner can be dismissed","14710","test_dismiss_cookies_banner","tests","2026-12-16","broken","2026-12-16","TestCookiesPolicy","test_cookies_policy","",""
