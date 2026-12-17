@@ -1,0 +1,10 @@
+{
+  "user": "admin",
+  "password": "admin",
+  "download_file_name": "test.txt",
+  "download_dir": "downloads",
+  "file_for_upload": "test_file.txt",
+  "source_dir": "tests/resources",
+  "login_success_message": "Welcome to the Secure Area. When you are done click logout below.",
+  "alert_success_message": "You successfully clicked an alert"
+}
